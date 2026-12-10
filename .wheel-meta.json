@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1178,
+  "structure": "umbrella",
+  "slug": "electricianredcliffe-107",
+  "project": "electrical-services-redcliffe-beginner-guide-ac9515280e085cc768",
+  "parent_t1_ref": "electricianredcliffe-153",
+  "node_role": "feeder",
+  "money_target": "electricianredcliffe.au",
+  "primary_kw": "electrical services redcliffe beginner guide",
+  "intended_url": "https://sitesau.github.io/electricianredcliffe-107/",
+  "tier": "T2",
+  "writeback_nonce": "3ca98e9170da3da4",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-services-redcliffe-what-to-expect-267516fad92e6e6be4/",
+      "anchor": "this electrical services redcliffe what to expect guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
